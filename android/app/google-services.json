@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "446571015530",
+    "project_id": "retailopedia-app",
+    "storage_bucket": "retailopedia-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:446571015530:android:b1a066e0f39577fb308913",
+        "android_client_info": {
+          "package_name": "com.retailopedia.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBsD3-z-0TYpE1mcr34zdBHzsZdt1zWHA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
